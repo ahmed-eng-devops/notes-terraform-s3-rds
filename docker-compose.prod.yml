@@ -9,5 +9,6 @@ services:
       DB_PASSWORD: ${DB_PASSWORD}
       DB_SSLMODE: require
       S3_BUCKET: ${S3_BUCKET}
+      AWS_REGION: ap-southeast-2
     ports:
       - "8000:8000"
