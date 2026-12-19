@@ -1,6 +1,6 @@
 services:
   app:
-    image: ${IMAGE}
+    build: .
     environment:
       DB_HOST: ${DB_HOST}
       DB_PORT: 5432
