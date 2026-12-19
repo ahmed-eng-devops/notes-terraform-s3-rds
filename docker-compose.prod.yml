@@ -1,0 +1,13 @@
+services:
+  app:
+    image: ${IMAGE}
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_PORT: 5432
+      DB_NAME: notes_db
+      DB_USER: notesadmin
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_SSLMODE: require
+      S3_BUCKET: ${S3_BUCKET}
+    ports:
+      - "8000:8000"
